@@ -1,6 +1,6 @@
 /*
  * Logique des horaires des bibliothèques : fonctions pures, sans dépendance, qui lisent l'API des horaires
- * (https://api.bib.umontreal.ca/horaires) et disent si un lieu est ouvert. Partagée par le bandeau des
+ * (https://api2.bib.umontreal.ca/horaires) et disent si un lieu est ouvert. Partagée par le bandeau des
  * horaires (bib-bandeau-horaires.min.js) et exportée aux sites (`harmonium/horaires.ts`) pour leurs propres
  * pages d'horaires.
  *
@@ -14,7 +14,7 @@ export interface Lieu {
   codeBib?: string
 }
 
-export const HORAIRES_API = 'https://api.bib.umontreal.ca/horaires'
+export const HORAIRES_API = 'https://api2.bib.umontreal.ca/horaires'
 
 const FUSEAU = 'America/Montreal'
 const FERME_BIENTOT_MIN = 30

@@ -25,7 +25,7 @@
  *   </section>
  *
  * bib-bandeau-horaires.min.js (facultatif, mais sans lui ni la liste ni le statut ne s'affichent : seul le
- * lien reste) lit l'API des horaires (data-api, https://api.bib.umontreal.ca/horaires par défaut ; deux jours,
+ * lien reste) lit l'API des horaires (data-api, https://api2.bib.umontreal.ca/horaires par défaut ; deux jours,
  * pour « ouvre demain ») et remplit le statut. data-defaut est le code de la bibliothèque choisie au premier
  * affichage ; le choix est gardé d'une page à l'autre (localStorage, facultatif). Le <option> porte le code
  * de l'API de chaque bibliothèque.
